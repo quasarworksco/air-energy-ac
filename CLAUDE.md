@@ -17,7 +17,10 @@ Haz estas preguntas **en un solo mensaje** y espera la respuesta. No inventes da
 - **Estilo visual:** _pendiente: pregúntalo antes de diseñar_
 - **Página de ejemplo:** _pendiente: pregúntalo antes de diseñar_
 - **Correo:** airenergyac@gmail.com
-- **Teléfono / WhatsApp:** +12813029085
+- **Teléfono principal:** (713) 777-9000 (brief 2027 del cliente)
+- **WhatsApp:** +1 (281) 302-9085
+- **Dirección:** 13955 Murphy Rd, Suite 214, Stafford, TX 77477
+- **Correo público:** info@airenergyac.com (el formulario sigue llegando a airenergyac@gmail.com)
 - **Redes sociales:** _pendiente: pregúntalo antes de diseñar_
 - **Idiomas:** _pendiente: pregúntalo antes de diseñar_
 - **Notas:** _pendiente: pregúntalo antes de diseñar_
@@ -44,7 +47,8 @@ Este repositorio trae en `.claude/skills/` el kit de diseño de DGP. Úsalo en e
 - Pie de página: © año, nombre de la empresa y "Diseñado por DGP Global Group" con enlace a https://dgpglobalgroup.com
 
 ## Cómo trabajar
-- Todo el sitio vive en `index.html` (CSS y JS dentro) salvo imágenes en `assets/`, a menos que el proyecto pida varias páginas.
+- El sitio tiene varias páginas (brief 2027). **No edites los HTML a mano:** se generan con `python3 _src/build.py` (textos EN/ES, menú, formulario, landing pages, sitemap). Estilos en `assets/site.css`, comportamiento en `assets/site.js`, IDs de GA4 / Google Ads en `assets/tracking.js`.
+- Landing pages de anuncios en `/lp/...` (noindex, sin menú). El formulario redirige a `/thank-you/`, donde se cuenta la conversión.
 - Cuando termines, haz commit y push a `main`: GitHub Pages publica solo.
 
 ## Página de entrega (/entrega) — cuando el sitio esté listo

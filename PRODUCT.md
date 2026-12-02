@@ -22,10 +22,11 @@ Marketing site for Air Energy AC (client of DGP Global Group, account: Moya Comp
 Visitors arrive mostly on a phone. Primary actions, in order: call, send the quote form. WhatsApp is a secondary channel through a floating button. Service is at the customer's location; there is no storefront address.
 
 ## Capabilities and Constraints
-- Phone and WhatsApp: +1 (281) 302-9085. The 713-777-9000 number painted on the van is NOT used.
-- Email: airenergyac@gmail.com
+- 2027 brief (Dec 2026): main phone (713) 777-9000; WhatsApp stays +1 (281) 302-9085; public email info@airenergyac.com (form still delivers to airenergyac@gmail.com through FormSubmit); office 13955 Murphy Rd, Suite 214, Stafford, TX 77477. The client already has a live site and mail on airenergyac.com; this build stays on airenergyac.dgp-link.com until DNS moves.
+- Multi-page site: Home, Air Conditioning (+ mini-split), Heating, Indoor Air Quality (ducts, purification, dryer vents), Commercial HVAC (+ apartments/property management), Financing, About; ad landing pages for AC repair, heating repair, AC replacement, duct cleaning. Goal: calls, service appointments and replacement estimates from Google Ads, Yelp and organic search.
+- Mascot name: Energ-E.
 - Quote form sends through FormSubmit (free) to the company email. The first submission triggers a one-time activation email that the client must confirm.
-- Service area: Houston and surrounding areas. No street address.
+- Service area: Stafford, Houston and surrounding areas (the city list in _src/build.py is a proposal pending client confirmation).
 - No social networks yet.
 - Undecided / not provided: business hours, 24/7 emergency availability, the exact service list (the van states "Air Conditioning & Heating"), brands installed, warranties, financing, free estimates.
 - Never request sensitive data (SSN, ITIN, ID documents) in forms.
