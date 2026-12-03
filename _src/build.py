@@ -670,7 +670,7 @@ def not_found():
     return page('/404.html', None, ('Page not found · Air Energy A/C & Heating', 'Página no encontrada · Air Energy A/C & Heating'),
                 ('Page not found.', 'Página no encontrada.'), body, noindex=True)
 
-VERSION = '20261202b'
+VERSION = '20261203a'
 
 if __name__ == '__main__':
     public = [home(), ac(), heating(), iaq(), commercial(), financing(), about()]
