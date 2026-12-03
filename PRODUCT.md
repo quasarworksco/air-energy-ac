@@ -26,7 +26,7 @@ Visitors arrive mostly on a phone. Primary actions, in order: call, send the quo
 - Multi-page site: Home, Air Conditioning (+ mini-split), Heating, Indoor Air Quality (ducts, purification, dryer vents), Commercial HVAC (+ apartments/property management), Financing, About; ad landing pages for AC repair, heating repair, AC replacement, duct cleaning. Goal: calls, service appointments and replacement estimates from Google Ads, Yelp and organic search.
 - Mascot name: Energ-E.
 - Quote form sends through FormSubmit (free) to the company email. The first submission triggers a one-time activation email that the client must confirm.
-- Service area: Stafford, Houston and surrounding areas (the city list in _src/build.py is a proposal pending client confirmation).
+- Service area: Stafford, Houston and surrounding areas (confirmed list: Stafford, Houston, Sugar Land, Missouri City, Richmond, Rosenberg, Katy, Pearland, Bellaire, Meadows Place, Fresno, Fulshear).
 - No social networks yet.
 - Undecided / not provided: business hours, 24/7 emergency availability, the exact service list (the van states "Air Conditioning & Heating"), brands installed, warranties, financing, free estimates.
 - Never request sensitive data (SSN, ITIN, ID documents) in forms.
