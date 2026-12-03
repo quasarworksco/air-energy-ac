@@ -22,7 +22,6 @@ CITY = 'Stafford, TX 77477'
 MAPS = 'https://www.google.com/maps/search/?api=1&query=' + 'Air+Energy+A%2FC+%26+Heating+13955+Murphy+Rd+Suite+214+Stafford+TX+77477'
 REVIEWS = MAPS  # Reemplazar por el enlace directo a las reseñas de Google Business cuando el cliente lo envíe
 BBB = 'https://www.bbb.org/search?find_text=Air%20Energy%20A%2FC%20%26%20Heating&find_loc=Stafford%2C%20TX'
-TRIAL = '<!-- Aviso de periodo de prueba de DGP. Para quitarlo al activar el sitio: borra esta línea en _src/build.py y assets/dgp-trial.js -->\n<script src="/assets/dgp-trial.js" data-expires="2026-11-18T23:59:59-06:00" data-site="Air Energy AC" defer></script>'
 AREAS = ['Stafford', 'Houston', 'Sugar Land', 'Missouri City', 'Richmond', 'Rosenberg', 'Katy', 'Pearland', 'Bellaire', 'Meadows Place', 'Fresno', 'Fulshear']
 
 # ---------- texts ----------
@@ -382,7 +381,6 @@ def page(path, cur, title, desc, body, crumbs=None, noindex=False, landing=False
 {ftr_html}
 <script>window.T={t_json}</script>
 <script src="/assets/site.js?v={VERSION}" defer></script>
-{TRIAL}
 </body>
 </html>
 '''
