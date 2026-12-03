@@ -300,7 +300,7 @@ def footer(landing=False):
             f'<li><address><a href="{MAPS}" target="_blank" rel="noopener">{STREET}<br>{CITY}</a></address></li></ul></div></div>'
             f'<div class="legal"><span>© <span id="yr">2026</span> Air Energy A/C &amp; Heating. {tx("All rights reserved.", "Todos los derechos reservados.")}</span>'
             f'<span>{tx("Designed by", "Diseñado por")} <a href="https://dgpglobalgroup.com" target="_blank" rel="noopener">DGP Global Group</a></span></div>'
-            f'<p class="credits">{tx("Reference photos:", "Fotos de referencia:")} U.S. Air Force {tx("(public domain)", "(dominio público)")} · rawpixel (CC0) · Jason Villanueva (CC0) · Shixart1985 (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener license">CC BY 2.0</a>) · P199 {tx("(public domain)", "(dominio público)")}</p>'
+            f'<p class="credits">{tx("Reference photos:", "Fotos de referencia:")} U.S. Air Force {tx("(public domain)", "(dominio público)")} · rawpixel (CC0) · Jason Villanueva (CC0) · Shixart1985 (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener license">CC BY 2.0</a>) · P199 {tx("(public domain)", "(dominio público)")} · <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>'
             f'</div></footer>'
             f'<div class="abar"><a class="btn btn-y" href="{TEL}">{ic("phone")}{tx("Call now", "Llamar")}</a>'
             f'<a class="btn btn-blue" href="#schedule" data-pre="service|">{ic("cal")}{tx("Schedule", "Agendar")}</a>'
@@ -474,7 +474,7 @@ def ac():
        + checks([('Installation of new mini-split systems', 'Instalación de sistemas mini-split nuevos'), ('Repair and maintenance', 'Reparación y mantenimiento'),
                  ('Comfort room by room', 'Confort cuarto por cuarto')])
        + f'<div class="cta"><a class="btn btn-blue" href="#schedule" data-pre="Free replacement estimate|Mini-split system">{tx("Get a free estimate", "Pedir presupuesto gratis")}{ic("arrow", "ico ico-go")}</a></div></div>'
-       + panel('split', 'Mini-split', 'Mini-split') + '</div></div></section>'
+       + media('/assets/foto-minisplit.webp', 1200, 800, 'Wall-mounted ductless mini-split air conditioner', 'Aire acondicionado mini-split montado en la pared') + '</div></div></section>'
      + band('AC not cooling? <em>Call us now</em>', '¿Su aire no enfría? <em>Llámenos ya</em>', 'Talk to a person and get your appointment scheduled.', 'Hable con una persona y agende su cita.', 'Schedule service|AC repair')
      + schedule_section('AC repair'))
     return page('/air-conditioning/', 'ac',
@@ -520,19 +520,19 @@ def iaq():
        f'{tx("Dust, debris and allergens build up inside ductwork over time. We clean your ducts and replace damaged ones so air reaches every room.", "Con el tiempo se acumulan polvo, suciedad y alérgenos dentro de los ductos. Los limpiamos y reemplazamos los dañados para que el aire llegue a cada cuarto.", "p")}'
        + checks([('Air duct cleaning', 'Limpieza de ductos'), ('Repair and replacement of damaged ductwork', 'Reparación y reemplazo de ductos dañados'), ('Better airflow to every room', 'Mejor flujo de aire en cada cuarto')])
        + f'<div class="cta"><a class="btn btn-blue" href="#schedule" data-pre="Schedule service|Air duct cleaning or replacement">{tx("Schedule duct service", "Agendar servicio de ductos")}{ic("arrow", "ico ico-go")}</a></div></div>'
-       + panel('duct', 'Air ducts', 'Ductos') + '</div></div></section>'
+       + media('/assets/foto-ductos.webp', 1182, 788, 'Flexible air ducts running along a ceiling', 'Ductos de aire flexibles a lo largo de un techo') + '</div></div></section>'
      + f'<section class="sec mist on-light" id="purification"><div class="wrap"><div class="split flip"><div class="txt" data-r>'
        f'{tx("Air purification", "Purificación del aire", "span", "class=\"eyebrow\"")}{tx("Breathe easier at home", "Respire mejor en casa", "h2")}'
        f'{tx("Air purification systems that work with your AC and heating to help reduce dust, allergens and odors.", "Sistemas de purificación que trabajan con su aire y calefacción para ayudar a reducir polvo, alérgenos y olores.", "p")}'
        + checks([('Systems that work with your HVAC', 'Sistemas que trabajan con su equipo'), ('A good option for homes with allergies or pets', 'Buena opción para casas con alergias o mascotas'), ('We recommend the right option for your home', 'Le recomendamos la opción correcta para su casa')])
        + f'<div class="cta"><a class="btn btn-blue" href="#schedule" data-pre="Schedule service|Air purification">{tx("Ask about air purification", "Preguntar por purificación")}{ic("arrow", "ico ico-go")}</a></div></div>'
-       + panel('wind', 'Clean air', 'Aire limpio') + '</div></div></section>'
+       + media('/assets/foto-purificador.webp', 1149, 766, 'Air purifier in a bright room', 'Purificador de aire en una habitación luminosa') + '</div></div></section>'
      + f'<section class="sec" id="dryer-vent"><div class="wrap"><div class="split"><div class="txt" data-r>'
        f'{tx("Dryer vents", "Ductos de secadora", "span", "class=\"eyebrow\"")}{tx("Dryer vent cleaning", "Limpieza de ductos de secadora", "h2")}'
        f'{tx("Lint buildup makes your dryer work harder and is a fire risk. We clean the vent from the dryer all the way outside.", "La pelusa acumulada hace trabajar de más a su secadora y es un riesgo de incendio. Limpiamos el ducto desde la secadora hasta afuera.", "p")}'
        + checks([('Clothes take longer to dry', 'La ropa tarda más en secarse'), ('The dryer or laundry room gets very hot', 'La secadora o el cuarto de lavado se calientan mucho'), ('You notice a burning smell', 'Nota olor a quemado')])
        + f'<div class="cta"><a class="btn btn-blue" href="#schedule" data-pre="Schedule service|Dryer vent cleaning">{tx("Schedule dryer vent cleaning", "Agendar limpieza")}{ic("arrow", "ico ico-go")}</a></div></div>'
-       + panel('dryer', 'Dryer vent', 'Ducto de secadora') + '</div></div></section>'
+       + media('/assets/foto-secadora.webp', 1200, 799, 'Washer and dryer in a home laundry room', 'Lavadora y secadora en el cuarto de lavado de una casa') + '</div></div></section>'
      + band('Better air <em>starts here</em>', 'El aire limpio <em>empieza aquí</em>', 'Call us or book online for duct cleaning, air purification or dryer vent service.', 'Llámenos o agende en línea su limpieza de ductos, purificación o ducto de secadora.', 'Schedule service|Air duct cleaning or replacement')
      + schedule_section('Air duct cleaning or replacement'))
     return page('/indoor-air-quality/', 'iaq',
@@ -559,7 +559,7 @@ def commercial():
        f'{tx("We work with apartment communities and property managers on repairs, maintenance and replacements across their units.", "Trabajamos con complejos de apartamentos y administradores de propiedades en reparaciones, mantenimiento y reemplazos de sus unidades.", "p")}'
        + checks([('Service for multiple units and properties', 'Servicio para varias unidades y propiedades'), ('Repairs, maintenance and replacements', 'Reparaciones, mantenimiento y reemplazos'), ('Clear communication with your team', 'Comunicación clara con su equipo')])
        + f'<div class="cta"><a class="btn btn-blue" href="#schedule" data-pre="Schedule service|Commercial HVAC">{tx("Talk to us about your properties", "Hablemos de sus propiedades")}{ic("arrow", "ico ico-go")}</a></div></div>'
-       + panel('apt', 'Property management', 'Administración de propiedades') + '</div></div></section>'
+       + media('/assets/foto-apartamentos.webp', 1200, 800, 'Apartment complex at dusk', 'Complejo de apartamentos al atardecer') + '</div></div></section>'
      + band('Manage a property? <em>Let’s talk</em>', '¿Administra una propiedad? <em>Hablemos</em>', 'Call us to set up service for your building or community.', 'Llámenos para coordinar el servicio de su edificio o complejo.', 'Schedule service|Commercial HVAC')
      + schedule_section('Commercial HVAC'))
     return page('/commercial/', 'com',
@@ -670,7 +670,7 @@ def not_found():
     return page('/404.html', None, ('Page not found · Air Energy A/C & Heating', 'Página no encontrada · Air Energy A/C & Heating'),
                 ('Page not found.', 'Página no encontrada.'), body, noindex=True)
 
-VERSION = '20261203a'
+VERSION = '20261203b'
 
 if __name__ == '__main__':
     public = [home(), ac(), heating(), iaq(), commercial(), financing(), about()]
